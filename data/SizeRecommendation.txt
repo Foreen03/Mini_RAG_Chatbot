@@ -1,0 +1,8 @@
+Height: 155-165cm, Weight: 50-60 kg, Recommended size S.
+Height: 160-170cm, Weight: 60-70 kg, Recommended size M.
+Height: 165-175cm, Weight: 70-80 kg, Recommended size L.
+Height: 170-178cm, Weight: 80-90 kg, Recommended size XL.
+Height: 175-182cm, Weight: 90-100 kg, Recommended size 2XL.
+Height: 178-185cm, Weight: 100-110 kg, Recommended size 3XL.
+Height: 180-190cm, Weight: 110-130 kg, Recommended size 4XL.
+Height: 190cm+, Weight: 130 kg+, Recommended size 5XL.
